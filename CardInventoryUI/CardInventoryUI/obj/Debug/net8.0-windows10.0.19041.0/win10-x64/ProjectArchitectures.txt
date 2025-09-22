@@ -1,0 +1,1 @@
+C:\Users\TechFast Australia\source\repos\CardInventoryUI\CardInventoryUI\CardInventoryUI.csproj;x64

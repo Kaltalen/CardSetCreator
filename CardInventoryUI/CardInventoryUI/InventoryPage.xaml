@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CardInventoryUI.InventoryPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="20">
+            <Border Stroke="Black"
+                Padding="5">
+                <HorizontalStackLayout 
+                    Padding="30,0"
+                    Spacing="25">
+                    <Image
+                        Source="https://cdn-cardmavin.mavin.io/wp-content/uploads/2019/12/Unsanctioned-MTG-set-symbol-150x146.png"
+                        HeightRequest="40"
+                        Aspect="AspectFit"/>
+
+                    <Label
+                        Text="MTG Whorehouse!"
+                        Style="{StaticResource Headline}"
+                        SemanticProperties.HeadingLevel="Level1" />
+                </HorizontalStackLayout>
+            </Border>
+            <Border Stroke="Black"
+                Padding="5">
+                <HorizontalStackLayout 
+                    Padding="10,0"
+                    Spacing="5">
+                    <Border Stroke="Black"
+                        Padding="1">
+                        <VerticalStackLayout
+                            Padding="3"
+                            Spacing="1">
+                            <Border Stroke="White"
+                                Padding="1">
+                                <FlexLayout Direction="Row"
+                                    FlexLayout.Grow="1">
+                                    <Label
+                                        Style="{StaticResource SubHeadline}"
+                                        Text="Include Colours:"/>
+                                    <CheckBox Color="Yellow"
+                                        x:Name = "WhiteCheckbox"
+                                        IsChecked="true"/>
+                                    <CheckBox Color="Blue" 
+                                        x:Name = "BlueCheckbox"
+                                        IsChecked="true"/>
+                                    <CheckBox Color="Black" 
+                                        x:Name = "BlackCheckbox"
+                                        IsChecked="true"/>
+                                    <CheckBox Color="Red" 
+                                        x:Name = "RedCheckbox"
+                                        IsChecked="true"/>
+                                    <CheckBox Color="Green" 
+                                        x:Name = "GreenCheckbox"
+                                        IsChecked="true"/>
+                                    <Label
+                                        Style="{StaticResource SubHeadline}"
+                                        Text="MultiColor:"/>
+                                    <CheckBox Color="Orange"
+                                        x:Name = "ColourSearchStyleCheckbox"
+                                        IsChecked="true"/>
+                                </FlexLayout>
+                            </Border>
+                            <Border Stroke="White"
+                                Padding="1">
+                                <FlexLayout Direction="Row"
+                                    FlexLayout.Grow="1">
+                                    <Label
+                                        Style="{StaticResource SubHeadline}"
+                                        Text="Name:"/>
+                                    <Entry x:Name = "SearchNameText"
+                                        FlexLayout.Grow="1"
+                                        Text = "" />
+                                </FlexLayout>
+                            </Border>
+                            <Border Stroke="White"
+                                Padding="1">
+                                <FlexLayout  Direction="Row"
+                                    FlexLayout.Grow="1">
+                                    <Label
+                                        Style="{StaticResource SubHeadline}"
+                                        Text="Type:"/>
+                                    <Entry x:Name = "SearchCardType"
+                                        FlexLayout.Grow="1"
+                                        Text = "" />
+                                </FlexLayout>
+                            </Border>
+                            <Border Stroke="White"
+                                Padding="1">
+                                <FlexLayout  Direction="Row"
+                                    FlexLayout.Grow="1">
+                                    <Label
+                                        Style="{StaticResource SubHeadline}"
+                                        Text="Text:"/>
+                                    <Entry x:Name = "SearchCardText"
+                                        FlexLayout.Grow="1"
+                                        Text = "" />
+                                </FlexLayout>
+                            </Border>
+                            <Button
+                                x:Name="CounterBtn"
+                                Text="Search" 
+                                Clicked="MTGSearch"
+                                HorizontalOptions="Fill" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Border Stroke="Black"
+                        Padding="5">
+                        <HorizontalStackLayout 
+                            Padding="5,0"
+                            Spacing="5">
+                            <Image
+                                Source="https://static.wikia.nocookie.net/mtgsalvation_gamepedia/images/0/07/Cardback_yellow.jpg/revision/latest?cb=20130727091021"
+                                x:Name="SelectedCardImage"
+                                HeightRequest="250"
+                                Aspect="AspectFit"/>
+
+                            <Border Stroke="White"
+                                Padding="5">
+                                <VerticalStackLayout 
+                                    Padding="1,0"
+                                    Spacing="5">
+                                    <Label
+                                        Text="No Card Selected"
+                                        HorizontalOptions="Start"
+                                        x:Name="SelectedCardName"
+                                        Style="{StaticResource SubHeadline}"
+                                        SemanticProperties.HeadingLevel="Level1" />
+                                    <Label
+                                        Text=""
+                                        x:Name="SelectedCardCmc"
+                                        HorizontalOptions="Start"
+                                        LineBreakMode="WordWrap"
+                                        SemanticProperties.HeadingLevel="Level1" />
+                                    <Label
+                                        Text=""
+                                        x:Name="SelectedCardType"
+                                        HorizontalOptions="Start"
+                                        LineBreakMode="WordWrap"
+                                        SemanticProperties.HeadingLevel="Level1" />
+                                    <Label
+                                        Text=""
+                                        x:Name="SelectedCardText"
+                                        HorizontalOptions="Start"
+                                        LineBreakMode="WordWrap"
+                                        SemanticProperties.HeadingLevel="Level1" />
+                                    <Label
+                                        Text=""
+                                        x:Name="SelectedCardSet"
+                                        HorizontalOptions="Start"
+                                        LineBreakMode="WordWrap"
+                                        SemanticProperties.HeadingLevel="Level1" />
+                                </VerticalStackLayout>
+                            </Border>
+                            <Border Stroke="White"
+    Padding="5">
+                                <VerticalStackLayout 
+        Padding="1,0"
+        Spacing="5">
+                                    <Border Stroke="White"
+            Padding="1">
+                                        <FlexLayout  Direction="Row"
+                FlexLayout.Grow="1">
+                                            <Label
+                    Style="{StaticResource SubHeadline}"
+                    Text="Count:"/>
+                                            <Entry x:Name = "CountEntry"
+                    FlexLayout.Grow="1"
+                    Keyboard="Numeric"
+                    Text = "1" />
+                                            <Stepper x:Name="_stepper"
+                    Maximum="360"
+                    Increment="30"
+                    HorizontalOptions="Center" />
+                                        </FlexLayout>
+                                    </Border>
+                                    <Border Stroke="White"
+            Padding="1">
+                                        <FlexLayout  Direction="Row"
+                FlexLayout.Grow="1">
+                                            <Label
+                    Style="{StaticResource SubHeadline}"
+                    Text="Isle:"/>
+                                            <Entry x:Name = "Location1Entry"
+                    FlexLayout.Grow="1"
+                    Text = "" />
+                                        </FlexLayout>
+                                    </Border>
+                                    <Border Stroke="White"
+            Padding="1">
+                                        <FlexLayout  Direction="Row"
+                FlexLayout.Grow="1">
+                                            <Label
+                    Style="{StaticResource SubHeadline}"
+                    Text="Shelf:"/>
+                                            <Entry x:Name = "Location2Entry"
+                    FlexLayout.Grow="1"
+                    Text = "" />
+                                        </FlexLayout>
+                                    </Border>
+
+
+                                    <Button
+            x:Name="AddToInventoryBtn"
+            Text="Add To Inventory" 
+            HorizontalOptions="Fill" />
+                                </VerticalStackLayout>
+                            </Border>
+                        </HorizontalStackLayout>
+                    </Border>
+                </HorizontalStackLayout>
+            </Border>
+
+
+
+
+
+
+
+
+            <Border Stroke="Black"
+                Padding="5">
+                <FlexLayout Direction="Row"
+                    AlignItems="Center"
+                    JustifyContent="SpaceEvenly"
+                    Wrap="Wrap"
+                    x:Name="CardView">
+
+                </FlexLayout>
+            </Border>
+        </VerticalStackLayout>
+        
+    </ScrollView>
+
+</ContentPage>
