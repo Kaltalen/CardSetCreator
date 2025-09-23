@@ -8,7 +8,6 @@
             Padding="30,0"
             Spacing="25">
             <Border Stroke="Black"
-                    Background="White"
                 Padding="5">
                 <HorizontalStackLayout 
                     Padding="30,0"
@@ -16,24 +15,20 @@
                     <Image
                         Source="https://64.media.tumblr.com/d6086cd81797c758c8ec2938f5d04d57/tumblr_nbn6ji0xVW1qc29lyo2_1280.png"
                         HeightRequest="40"
-                        BackgroundColor="Gray"
                         Aspect="AspectFit"/>
 
                     <Label
-                        Text="MTG Whorehouse!"
+                        Text="MTG Warehouse!"
                         Style="{StaticResource Headline}"
-                        BackgroundColor="Gray"
                         SemanticProperties.HeadingLevel="Level1" />
                     <Label
-                        Text="Cateloging you MTG collection like they do in a whorehouse"
+                        Text="Cateloging you MTG collection like they do in a Warehouse"
                         Style="{StaticResource SubHeadline}"
-                        BackgroundColor="Gray"
                         SemanticProperties.HeadingLevel="Level2"/>
                 </HorizontalStackLayout>
             </Border>
 
             <Border Stroke="Black"
-                    Background="White"
                 Padding="5">
                 <FlexLayout Direction="Row"
                      AlignItems="Center"
@@ -44,19 +39,16 @@
                 </FlexLayout>
             </Border>
             <Border Stroke="Black"
-                Background="White"
                 Padding="5">
                 <HorizontalStackLayout 
                     Padding="10,0"
                     Spacing="5">
                     <Border Stroke="Green"
-                        Background="White"
                         Padding="1">
                         <VerticalStackLayout
                             Padding="3"
                             Spacing="1">
                             <Border Stroke="White"
-                                Background="White"
                                 Padding="1">
                                 <FlexLayout Direction="Row"
                                     FlexLayout.Grow="1">
@@ -95,7 +87,6 @@
                                 </FlexLayout>
                             </Border>
                             <Border Stroke="White"
-                                Background="White"
                                 Padding="1">
                                 <FlexLayout Direction="Row"
                                     FlexLayout.Grow="1">
@@ -110,7 +101,6 @@
                                 </FlexLayout>
                             </Border>
                             <Border Stroke="White"
-                                Background="White"
                                 Padding="1">
                                 <Picker x:Name = "SetPicker">
                                     <Picker.ItemsSource>
@@ -120,7 +110,6 @@
                                 </Picker>
                             </Border>
                             <Border Stroke="White"
-                                Background="White"
                                 Padding="1">
                                 <FlexLayout  Direction="Row"
                                     FlexLayout.Grow="1">
@@ -135,7 +124,6 @@
                                 </FlexLayout>
                             </Border>
                             <Border Stroke="White"
-                                Background="White"
                                 Padding="1">
                                 <FlexLayout  Direction="Row"
                                     FlexLayout.Grow="1">
@@ -158,7 +146,6 @@
                     </Border>
 
                     <Border Stroke="Black"
-                            Background="White"
                         VerticalOptions="Fill"
                         Padding="5">
                         <HorizontalStackLayout 
@@ -210,7 +197,6 @@
                                 VerticalOptions="Center"
                                 Spacing="5">
                                 <Border Stroke="White"
-                                    Background="White"
                                     Padding="1">
                                     <FlexLayout  Direction="Row"
                                         FlexLayout.Grow="1">
@@ -230,7 +216,6 @@
                                     </FlexLayout>
                                 </Border>
                                 <Border Stroke="White"
-                                    Background="White"
                                     Padding="1">
                                     <FlexLayout  Direction="Row"
                                         FlexLayout.Grow="1">
@@ -245,7 +230,6 @@
                                     </FlexLayout>
                                 </Border>
                                 <Border Stroke="White"
-                                    Background="White"
                                     Padding="1">
                                     <FlexLayout  Direction="Row"
                                         FlexLayout.Grow="1">
@@ -271,7 +255,6 @@
 
 
             <Border Stroke="Blue"
-                    Background="White"
                 Padding="5">
                 <FlexLayout Direction="Row"
                     AlignItems="Center"

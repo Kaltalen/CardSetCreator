@@ -1,1 +1,1 @@
-C:\Users\Talen\Documents\Repos\CardInventoryUI\CardInventoryUI\CardInventoryUI.csproj;x64
+C:\Users\Talen\Repos\CardSetCreator\CardInventoryUI\CardInventoryUI\CardInventoryUI.csproj;x64

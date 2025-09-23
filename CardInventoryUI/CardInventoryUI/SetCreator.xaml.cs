@@ -2,8 +2,8 @@
 using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
-using CommunityToolkit.Maui.Alerts;
-using CommunityToolkit.Maui.Storage;
+//using CommunityToolkit.Maui.Alerts;
+//using CommunityToolkit.Maui.Storage;
 using Microsoft.Maui.Controls;
 using Microsoft.Maui.Storage;
 using MtgApiManager.Lib.Core;
@@ -130,16 +130,16 @@ namespace CardInventoryUI
         }
         async Task SaveFile(string file, CancellationToken cancellationToken)
         {
-            using var stream = new MemoryStream(Encoding.Default.GetBytes(file));
-            var fileSaverResult = await FileSaver.Default.SaveAsync("test.csv", stream, cancellationToken);
-            if (fileSaverResult.IsSuccessful)
-            {
-                await Toast.Make($"The file was saved successfully to location: {fileSaverResult.FilePath}").Show(cancellationToken);
-            }
-            else
-            {
-                await Toast.Make($"The file was not saved successfully with error: {fileSaverResult.Exception.Message}").Show(cancellationToken);
-            }
+            //using var stream = new MemoryStream(Encoding.Default.GetBytes(file));
+            //var fileSaverResult = await FileSaver.Default.SaveAsync("test.csv", stream, cancellationToken);
+            //if (fileSaverResult.IsSuccessful)
+            //{
+            //    await Toast.Make($"The file was saved successfully to location: {fileSaverResult.FilePath}").Show(cancellationToken);
+            //}
+            //else
+            //{
+            //    await Toast.Make($"The file was not saved successfully with error: {fileSaverResult.Exception.Message}").Show(cancellationToken);
+            //}
         }
 
 

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Talen\\Documents\\Repos\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj": {}
+    "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Talen\\Documents\\Repos\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj": {
+    "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Talen\\Documents\\Repos\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj",
+        "projectUniqueName": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj",
         "projectName": "CardInventoryUI",
-        "projectPath": "C:\\Users\\Talen\\Documents\\Repos\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj",
+        "projectPath": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj",
         "packagesPath": "C:\\Users\\Talen\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Talen\\Documents\\Repos\\CardInventoryUI\\CardInventoryUI\\obj\\",
+        "outputPath": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\obj\\",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "fallbackFolders": [

@@ -8,7 +8,7 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = CardInventoryUI
-build_property.ProjectDir = C:\Users\Talen\Documents\Repos\CardInventoryUI\CardInventoryUI\
+build_property.ProjectDir = C:\Users\Talen\Repos\CardSetCreator\CardInventoryUI\CardInventoryUI\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTAotOptimizerEnabled = true
@@ -22,49 +22,49 @@ build_property.CsWinRTUseWindowsUIXamlProjections = false
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Talen/Documents/Repos/CardInventoryUI/CardInventoryUI/App.xaml]
+[C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/App.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.App.xaml
 build_metadata.AdditionalFiles.TargetPath = App.xaml
 build_metadata.AdditionalFiles.RelativePath = App.xaml
 
-[C:/Users/Talen/Documents/Repos/CardInventoryUI/CardInventoryUI/AppShell.xaml]
+[C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/AppShell.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
 build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
 
-[C:/Users/Talen/Documents/Repos/CardInventoryUI/CardInventoryUI/DeckPage.xaml]
+[C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/DeckPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.DeckPage.xaml
 build_metadata.AdditionalFiles.TargetPath = DeckPage.xaml
 build_metadata.AdditionalFiles.RelativePath = DeckPage.xaml
 
-[C:/Users/Talen/Documents/Repos/CardInventoryUI/CardInventoryUI/InventoryPage.xaml]
+[C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/InventoryPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.InventoryPage.xaml
 build_metadata.AdditionalFiles.TargetPath = InventoryPage.xaml
 build_metadata.AdditionalFiles.RelativePath = InventoryPage.xaml
 
-[C:/Users/Talen/Documents/Repos/CardInventoryUI/CardInventoryUI/MainPage.xaml]
+[C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/MainPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.MainPage.xaml
 build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
 build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
 
-[C:/Users/Talen/Documents/Repos/CardInventoryUI/CardInventoryUI/Resources/Styles/Colors.xaml]
+[C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.Resources.Styles.Colors.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
 
-[C:/Users/Talen/Documents/Repos/CardInventoryUI/CardInventoryUI/Resources/Styles/Styles.xaml]
+[C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/Resources/Styles/Styles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
 
-[C:/Users/Talen/Documents/Repos/CardInventoryUI/CardInventoryUI/SetCreator.xaml]
+[C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/SetCreator.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.SetCreator.xaml
 build_metadata.AdditionalFiles.TargetPath = SetCreator.xaml

@@ -18,11 +18,11 @@
                         Aspect="AspectFit"/>
 
                     <Label
-                        Text="MTG Whorehouse!"
+                        Text="MTG Set Designer!"
                         Style="{StaticResource Headline}"
                         SemanticProperties.HeadingLevel="Level1" />
                     <Label
-                        Text="Cateloging you MTG collection like they do in a whorehouse"
+                        Text="Designing Sets"
                         Style="{StaticResource SubHeadline}"
                         SemanticProperties.HeadingLevel="Level2"/>
                 </HorizontalStackLayout>

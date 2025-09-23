@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "SMbnugHoukk=",
+  "dgSpecHash": "momnIWAPwh8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Talen\\Documents\\Repos\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj",
+  "projectFilePath": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Talen\\.nuget\\packages\\flurl\\3.0.2\\flurl.3.0.2.nupkg.sha512",
     "C:\\Users\\Talen\\.nuget\\packages\\flurl.http\\3.2.0\\flurl.http.3.2.0.nupkg.sha512",

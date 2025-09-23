@@ -18,7 +18,7 @@
                         Aspect="AspectFit"/>
 
                     <Label
-                        Text="MTG Whorehouse!"
+                        Text="MTG Warehouse!"
                         Style="{StaticResource Headline}"
                         SemanticProperties.HeadingLevel="Level1" />
                 </HorizontalStackLayout>
