@@ -25,5 +25,9 @@
             Icon="cat.png">
             <ShellContent ContentTemplate="{DataTemplate local:SetCreator}" />
         </Tab>
+        <Tab Title="CardConstructor"
+            Icon="cat.png">
+            <ShellContent ContentTemplate="{DataTemplate local:CardConstructor}" />
+        </Tab>
     </TabBar>
 </Shell>

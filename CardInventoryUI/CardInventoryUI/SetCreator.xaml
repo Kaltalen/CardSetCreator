@@ -27,18 +27,38 @@
                         SemanticProperties.HeadingLevel="Level2"/>
                 </HorizontalStackLayout>
             </Border>
-            <Button
-                x:Name="PickCSVBtn"
-                Text="Load CSV" 
-                Clicked="PickCSV"
-                HorizontalOptions="Fill"
-                VerticalOptions="Center"/>
-            <Button
-                x:Name="SaveCSVBtn"
-                Text="Save CSV" 
-                Clicked="SaveCSV"
-                HorizontalOptions="Fill"
-                VerticalOptions="Center"/>
+
+
+            <FlexLayout Direction="Row"
+                FlexLayout.Grow="1">
+                <Button
+                    x:Name="PickCSVBtn"
+                    Text="Load CSV" 
+                    Clicked="PickCSV"
+                    HorizontalOptions="Fill"
+                    VerticalOptions="Center"/>
+                <Button
+                    x:Name="SaveCSVBtn"
+                    Text="Save CSV" 
+                    Clicked="SaveCSV"
+                    HorizontalOptions="Fill"
+                    VerticalOptions="Center"/>
+                <Label
+                        Text="Designing Sets"
+                        x:Name="StatsLabel1"
+                        Style="{StaticResource SubHeadline}"/>
+                <Label
+                        Text="Designing Sets"
+                        x:Name="StatsLabel2"
+                        Style="{StaticResource SubHeadline}"/>
+                <Label
+                        Text="Designing Sets"
+                        x:Name="StatsLabel3"
+                        Style="{StaticResource SubHeadline}"/>
+            </FlexLayout>
+
+
+            
 
             <Border Stroke="Black"
                 Padding="5">

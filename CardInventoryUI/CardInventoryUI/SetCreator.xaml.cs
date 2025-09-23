@@ -2,6 +2,8 @@
 using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
+using System.Xml.Linq;
+
 //using CommunityToolkit.Maui.Alerts;
 //using CommunityToolkit.Maui.Storage;
 using Microsoft.Maui.Controls;
@@ -9,6 +11,7 @@ using Microsoft.Maui.Storage;
 using MtgApiManager.Lib.Core;
 using MtgApiManager.Lib.Model;
 using MtgApiManager.Lib.Service;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace CardInventoryUI
 {
@@ -16,6 +19,7 @@ namespace CardInventoryUI
     {
         int mode = 0;
         bool displaySets = false;
+        List<CardDesign> cardDesigns = new List<CardDesign>();
         Inventory _inventory => InventoryPage.Inventory;
         IMtgServiceProvider _serviceProvider;
 
@@ -162,15 +166,17 @@ namespace CardInventoryUI
                         {
                             ColumnDefinitions =
                             {
-                                new ColumnDefinition { Width = new GridLength(80) },
-                                new ColumnDefinition { Width = new GridLength(40) },
-                                new ColumnDefinition { Width = new GridLength(250) },
-                                new ColumnDefinition { Width = new GridLength(100) },
-                                new ColumnDefinition { Width = new GridLength(80) },
-                                new ColumnDefinition { Width = new GridLength(100) },
-                                new ColumnDefinition { Width = new GridLength(250) },
-                                new ColumnDefinition { Width = new GridLength(60) },
-                                new ColumnDefinition { Width = new GridLength(800) },
+                                new ColumnDefinition { Width = new GridLength(75) },    //Button
+                                new ColumnDefinition { Width = new GridLength(40) },    //Number
+                                new ColumnDefinition { Width = new GridLength(240) },   //Name
+                                new ColumnDefinition { Width = new GridLength(90) },   //Slot
+                                new ColumnDefinition { Width = new GridLength(65) },    //Rarity
+                                new ColumnDefinition { Width = new GridLength(90) },   //Manacost
+                                new ColumnDefinition { Width = new GridLength(250) },   //Type
+                                new ColumnDefinition { Width = new GridLength(50) },    //PT
+                                new ColumnDefinition { Width = new GridLength(600) },   //Notes
+                                new ColumnDefinition { Width = new GridLength(200) },   //Tags
+                                new ColumnDefinition { Width = new GridLength(150) },   //Tags
                             }
                         };
                         string[] columns = Regex.Split(line, @",(?=(?:[^""]*""[^""]*"")*[^""]*$)");
@@ -182,21 +188,87 @@ namespace CardInventoryUI
                             VerticalOptions = LayoutOptions.Center
                         }, i, j);
                         i++;
-                        foreach (string col in columns)
-                        {
-                            //grid.Add(new BoxView
-                            //{
-                            //    Color = Colors.DarkGray,
 
-                            //},i,j);
-                            grid.Add(new Entry
-                            {
-                                Text = col,
-                                HorizontalOptions = LayoutOptions.Fill,
-                                VerticalOptions = LayoutOptions.Center
-                            }, i, j);
-                            i++;
-                        }
+                        CardDesign cd = new CardDesign(columns[0], columns[1], columns[2], columns[3], columns[4], columns[5], columns[6], columns[7]);
+                        cardDesigns.Add(cd);
+                        grid.Add(new Entry
+                        {
+                            Text = cd.Number,
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 1, j);
+                        grid.Add(new Entry
+                        {
+                            Text = cd.Name,
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 2, j);
+                        grid.Add(new Entry
+                        {
+                            Text = cd.Slot,
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 3, j);
+                        grid.Add(new Entry
+                        {
+                            Text = cd.Rarity,
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 4, j);
+                        grid.Add(new Entry
+                        {
+                            Text = cd.ManaCost,
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 5, j);
+                        grid.Add(new Entry
+                        {
+                            Text = cd.Type,
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 6, j);
+                        grid.Add(new Entry
+                        {
+                            Text = cd.PowerToughness,
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 7, j);
+                        grid.Add(new Entry
+                        {
+                            Text = cd.Notes,
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 8, j);
+                        grid.Add(new Entry
+                        {
+                            Text = string.Join(",", cd.Tags),
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 9, j);
+                        grid.Add(new Entry
+                        {
+                            Text = string.Join(",", cd.Colours),
+                            HorizontalOptions = LayoutOptions.Fill,
+                            VerticalOptions = LayoutOptions.Center
+                        }, 10, j);
+
+
+
+                        //foreach (string col in columns)
+                        //{
+                        //    //grid.Add(new BoxView
+                        //    //{
+                        //    //    Color = Colors.DarkGray,
+                        //    //},i,j);
+
+                        //    grid.Add(new Entry
+                        //    {
+                        //        Text = col,
+                        //        HorizontalOptions = LayoutOptions.Fill,
+                        //        VerticalOptions = LayoutOptions.Center
+                        //    }, i, j);
+                        //    i++;
+                        //}
 
 
                         //Label image = new Label
@@ -204,9 +276,11 @@ namespace CardInventoryUI
                         //    Text = line,
                         //    WidthRequest = 1200
                         //};
+
                         CardList.Add(grid);
                     }
                 }
+                CalculateStats(cardDesigns);
 
             }
             catch (Exception ex)
@@ -215,6 +289,79 @@ namespace CardInventoryUI
             }
 
         }
+
+        private void CalculateStats(List<CardDesign> cardDesigns)
+        {
+            //Count each of the colours
+            Dictionary<string, int> colourCounts = new Dictionary<string, int>();
+            foreach (var cd in cardDesigns)
+            {
+                foreach (var colour in cd.Colours)
+                {
+                    if (colourCounts.ContainsKey(colour))
+                    {
+                        colourCounts[colour]++;
+                    }
+                    else
+                    {
+                        colourCounts[colour] = 1;
+                    }
+                }
+            }
+
+            //Count each of the rarities
+            Dictionary<string, int> rarityCounts = new Dictionary<string, int>();
+            foreach (var cd in cardDesigns)
+            {
+                var rarity = cd.Rarity;
+                if (rarityCounts.ContainsKey(rarity))
+                {
+                    rarityCounts[rarity]++;
+                }
+                else
+                {
+                    rarityCounts[rarity] = 1;
+                }
+            }
+            //Count each of the types
+            Dictionary<string, int> tagCounts = new Dictionary<string, int>();
+            foreach (var cd in cardDesigns)
+            {
+                foreach (var tag in cd.Tags)
+                {
+                    if (tagCounts.ContainsKey(tag))
+                    {
+                        tagCounts[tag]++;
+                    }
+                    else
+                    {
+                        tagCounts[tag] = 1;
+                    }
+                }
+            }
+
+
+
+            StringBuilder sb1 = new StringBuilder();
+            foreach (var kvp in colourCounts)
+            {
+                sb1.AppendLine($"{kvp.Key}: {kvp.Value}");
+            }
+            StringBuilder sb2 = new StringBuilder();
+            foreach (var kvp in rarityCounts)
+            {
+                sb2.AppendLine($"{kvp.Key}: {kvp.Value}");
+            }
+            StringBuilder sb3 = new StringBuilder();
+            foreach (var kvp in tagCounts)
+            {
+                sb3.AppendLine($"{kvp.Key}: {kvp.Value}");
+            }
+            StatsLabel1.Text = sb1.ToString();
+            StatsLabel2.Text = sb2.ToString();
+            StatsLabel3.Text = sb3.ToString();
+        }
+
 
         private void OnCardClick(ICard card, object sender, EventArgs e)
         {

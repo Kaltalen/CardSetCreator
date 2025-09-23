@@ -64,6 +64,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <Compile Update="CardConstructor.xaml.cs">
+	    <DependentUpon>CardConstructor.xaml</DependentUpon>
+	  </Compile>
 	  <Compile Update="SetCreator.xaml.cs">
 	    <DependentUpon>SetCreator.xaml</DependentUpon>
 	  </Compile>
@@ -76,6 +79,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <MauiXaml Update="CardConstructor.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="SetCreator.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>

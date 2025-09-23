@@ -3,28 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\setcreator.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\setcreator.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\cardconstructor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\cardconstructor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\cardconstructor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\cardconstructor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\inventorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\inventorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\deckpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\deckpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\deckpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\deckpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\setcreator.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\setcreator.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\setentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\setentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\inventorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\inventorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\carddesign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\carddesign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\setcreator.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\setcreator.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Talen\\.nuget\\packages\\microsoft.windowsappsdk\\1.7.250606001\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
@@ -57,24 +85,12 @@
       "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\inventorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\inventoryentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\inventoryentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\setentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\setentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|c:\\users\\talen\\repos\\cardsetcreator\\cardinventoryui\\cardinventoryui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B736BE9E-55B9-4FAC-9702-FC94C09E2949}|CardInventoryUI\\CardInventoryUI.csproj|solutionrelative:cardinventoryui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -84,60 +100,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Microsoft.Maui.Core.After.targets",
-              "DocumentMoniker": "C:\\Users\\Talen\\.nuget\\packages\\microsoft.maui.core\\9.0.110\\buildTransitive\\Microsoft.Maui.Core.After.targets",
-              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.maui.core\\9.0.110\\buildTransitive\\Microsoft.Maui.Core.After.targets",
-              "ToolTip": "C:\\Users\\Talen\\.nuget\\packages\\microsoft.maui.core\\9.0.110\\buildTransitive\\Microsoft.Maui.Core.After.targets",
-              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.maui.core\\9.0.110\\buildTransitive\\Microsoft.Maui.Core.After.targets",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-09-22T07:02:50.34Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "InventoryPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\InventoryPage.xaml.cs",
-              "RelativeDocumentMoniker": "CardInventoryUI\\InventoryPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\InventoryPage.xaml.cs",
-              "RelativeToolTip": "CardInventoryUI\\InventoryPage.xaml.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAlwLYAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\Card.cs",
+              "RelativeDocumentMoniker": "CardInventoryUI\\Card.cs",
+              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\Card.cs",
+              "RelativeToolTip": "CardInventoryUI\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T06:26:51.3Z"
+              "WhenOpened": "2025-09-23T13:14:54.516Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "CardConstructor.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardConstructor.xaml.cs",
+              "RelativeDocumentMoniker": "CardInventoryUI\\CardConstructor.xaml.cs",
+              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardConstructor.xaml.cs",
+              "RelativeToolTip": "CardInventoryUI\\CardConstructor.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwDUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:12:25.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CardConstructor.xaml",
+              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardConstructor.xaml",
+              "RelativeDocumentMoniker": "CardInventoryUI\\CardConstructor.xaml",
+              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardConstructor.xaml",
+              "RelativeToolTip": "CardInventoryUI\\CardConstructor.xaml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBUAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-23T13:12:18.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "InventoryPage.xaml",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\InventoryPage.xaml",
               "RelativeDocumentMoniker": "CardInventoryUI\\InventoryPage.xaml",
               "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\InventoryPage.xaml",
               "RelativeToolTip": "CardInventoryUI\\InventoryPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAH8AAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-09-22T06:26:51.301Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Inventory.cs",
-              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\Inventory.cs",
-              "RelativeDocumentMoniker": "CardInventoryUI\\Inventory.cs",
-              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\Inventory.cs",
-              "RelativeToolTip": "CardInventoryUI\\Inventory.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAawCwAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T06:26:51.302Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "InventoryEntry.cs",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\InventoryEntry.cs",
               "RelativeDocumentMoniker": "CardInventoryUI\\InventoryEntry.cs",
@@ -149,7 +168,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 22,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\App.xaml",
               "RelativeDocumentMoniker": "CardInventoryUI\\App.xaml",
@@ -161,7 +180,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\App.xaml.cs",
               "RelativeDocumentMoniker": "CardInventoryUI\\App.xaml.cs",
@@ -173,20 +192,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "AppShell.xaml",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\AppShell.xaml",
               "RelativeDocumentMoniker": "CardInventoryUI\\AppShell.xaml",
               "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\AppShell.xaml",
               "RelativeToolTip": "CardInventoryUI\\AppShell.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-09-22T06:26:51.306Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 17,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "CardInventoryUI\\MainPage.xaml.cs",
@@ -198,28 +217,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "DeckPage.xaml",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\DeckPage.xaml",
               "RelativeDocumentMoniker": "CardInventoryUI\\DeckPage.xaml",
               "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\DeckPage.xaml",
               "RelativeToolTip": "CardInventoryUI\\DeckPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-09-22T06:26:51.312Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\MainPage.xaml",
               "RelativeDocumentMoniker": "CardInventoryUI\\MainPage.xaml",
               "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\MainPage.xaml",
               "RelativeToolTip": "CardInventoryUI\\MainPage.xaml",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAACMAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAAABQBAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-09-22T06:26:51.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SetCreator.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\SetCreator.xaml.cs",
+              "RelativeDocumentMoniker": "CardInventoryUI\\SetCreator.xaml.cs",
+              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\SetCreator.xaml.cs",
+              "RelativeToolTip": "CardInventoryUI\\SetCreator.xaml.cs",
+              "ViewState": "AgIAAEgBAAAAAAAAAAAgwGMBAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T05:38:07.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CardDesign.cs",
+              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardDesign.cs",
+              "RelativeDocumentMoniker": "CardInventoryUI\\CardDesign.cs",
+              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardDesign.cs",
+              "RelativeToolTip": "CardInventoryUI\\CardDesign.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwB8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:23:55.268Z",
               "EditorCaption": ""
             },
             {
@@ -230,27 +275,77 @@
               "RelativeDocumentMoniker": "CardInventoryUI\\SetCreator.xaml",
               "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\SetCreator.xaml",
               "RelativeToolTip": "CardInventoryUI\\SetCreator.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAD4AAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-09-23T05:38:05.208Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "SetCreator.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\SetCreator.xaml.cs",
-              "RelativeDocumentMoniker": "CardInventoryUI\\SetCreator.xaml.cs",
-              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\SetCreator.xaml.cs",
-              "RelativeToolTip": "CardInventoryUI\\SetCreator.xaml.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAowEAAAAAxAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "CardInventoryUI\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\MauiProgram.cs",
+              "RelativeToolTip": "CardInventoryUI\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-23T05:38:07.321Z",
+              "WhenOpened": "2025-09-22T06:26:51.313Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 6,
+              "Title": "SetEntry.cs",
+              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\SetEntry.cs",
+              "RelativeDocumentMoniker": "CardInventoryUI\\SetEntry.cs",
+              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\SetEntry.cs",
+              "RelativeToolTip": "CardInventoryUI\\SetEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T06:26:51.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\Inventory.cs",
+              "RelativeDocumentMoniker": "CardInventoryUI\\Inventory.cs",
+              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\Inventory.cs",
+              "RelativeToolTip": "CardInventoryUI\\Inventory.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAawCwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T06:26:51.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InventoryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\InventoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "CardInventoryUI\\InventoryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\InventoryPage.xaml.cs",
+              "RelativeToolTip": "CardInventoryUI\\InventoryPage.xaml.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAlwLYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T06:26:51.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Microsoft.Maui.Core.After.targets",
+              "DocumentMoniker": "C:\\Users\\Talen\\.nuget\\packages\\microsoft.maui.core\\9.0.110\\buildTransitive\\Microsoft.Maui.Core.After.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.maui.core\\9.0.110\\buildTransitive\\Microsoft.Maui.Core.After.targets",
+              "ToolTip": "C:\\Users\\Talen\\.nuget\\packages\\microsoft.maui.core\\9.0.110\\buildTransitive\\Microsoft.Maui.Core.After.targets",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.maui.core\\9.0.110\\buildTransitive\\Microsoft.Maui.Core.After.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-22T07:02:50.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "App.g.i.cs",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
               "RelativeDocumentMoniker": "CardInventoryUI\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
@@ -262,19 +357,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "SetEntry.cs",
-              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\SetEntry.cs",
-              "RelativeDocumentMoniker": "CardInventoryUI\\SetEntry.cs",
-              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\SetEntry.cs",
-              "RelativeToolTip": "CardInventoryUI\\SetEntry.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T06:26:51.311Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 13,
               "Title": "Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
               "DocumentMoniker": "C:\\Users\\Talen\\.nuget\\packages\\microsoft.windowsappsdk\\1.7.250606001\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.windowsappsdk\\1.7.250606001\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
@@ -282,12 +365,11 @@
               "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.windowsappsdk\\1.7.250606001\\buildTransitive\\Microsoft.UI.Xaml.Markup.Compiler.interop.targets",
               "ViewState": "AgIAABUBAAAAAAAAAAAWwDcBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-09-22T07:06:17.634Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-22T07:06:17.634Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 14,
               "Title": "CardInventoryUI.csproj",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\CardInventoryUI.csproj",
               "RelativeDocumentMoniker": "CardInventoryUI\\CardInventoryUI.csproj",
@@ -295,12 +377,11 @@
               "RelativeToolTip": "CardInventoryUI\\CardInventoryUI.csproj",
               "ViewState": "AgIAAEUAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-22T06:26:51.294Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-22T06:26:51.294Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 19,
               "Title": "DeckPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\DeckPage.xaml.cs",
               "RelativeDocumentMoniker": "CardInventoryUI\\DeckPage.xaml.cs",
@@ -309,18 +390,6 @@
               "ViewState": "AgIAAJAAAAAAAAAAAAAtwKYAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-22T06:26:51.23Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "MauiProgram.cs",
-              "DocumentMoniker": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\MauiProgram.cs",
-              "RelativeDocumentMoniker": "CardInventoryUI\\MauiProgram.cs",
-              "ToolTip": "C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\MauiProgram.cs",
-              "RelativeToolTip": "CardInventoryUI\\MauiProgram.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T06:26:51.313Z"
             }
           ]
         }

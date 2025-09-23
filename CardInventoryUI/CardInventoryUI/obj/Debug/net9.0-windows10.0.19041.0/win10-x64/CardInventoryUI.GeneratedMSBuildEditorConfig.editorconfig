@@ -34,6 +34,12 @@ build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.AppShell.x
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
 build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
 
+[C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/CardConstructor.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.CardConstructor.xaml
+build_metadata.AdditionalFiles.TargetPath = CardConstructor.xaml
+build_metadata.AdditionalFiles.RelativePath = CardConstructor.xaml
+
 [C:/Users/Talen/Repos/CardSetCreator/CardInventoryUI/CardInventoryUI/DeckPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = CardInventoryUI.DeckPage.xaml
