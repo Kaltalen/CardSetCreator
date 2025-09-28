@@ -67,6 +67,18 @@
             "MtgApiManager.Lib": {
               "target": "Package",
               "version": "[2.3.3, )"
+            },
+            "SkiaSharp": {
+              "target": "Package",
+              "version": "[3.119.1, )"
+            },
+            "SkiaSharp.Views.Maui.Controls": {
+              "target": "Package",
+              "version": "[3.119.1, )"
+            },
+            "Svg.Skia": {
+              "target": "Package",
+              "version": "[3.2.1, )"
             }
           },
           "imports": [

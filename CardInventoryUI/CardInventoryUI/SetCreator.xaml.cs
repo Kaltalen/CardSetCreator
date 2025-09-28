@@ -11,12 +11,14 @@ using Microsoft.Maui.Storage;
 using MtgApiManager.Lib.Core;
 using MtgApiManager.Lib.Model;
 using MtgApiManager.Lib.Service;
+using SkiaSharp.Views.Maui;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace CardInventoryUI
 {
     public partial class SetCreator : ContentPage
     {
+        private Card? _card;
         int mode = 0;
         bool displaySets = false;
         List<CardDesign> cardDesigns = new List<CardDesign>();
@@ -36,8 +38,13 @@ namespace CardInventoryUI
 
         private void MTGSearch(object sender, EventArgs e)
         {
-            
 
+
+        }
+        private void OnPaintSurface(object sender, SKPaintSurfaceEventArgs e)
+        {
+            var renderer = new CardRenderer();
+            renderer.OnPaintSurface(sender, e, _card);
         }
 
 
@@ -106,25 +113,37 @@ namespace CardInventoryUI
                     string csvRow = $"{s1},{s2},{s3},{s4},{s5},{s6},{s7},{s8}";
 
 
-                    if(i<5)
-                    {
-                        DisplayAlert("File Picker Result", csvRow, "OK");
-                    }
 
-
-                    
-                    
 
                     i++;
                     file += csvRow + "\n";
                 }
 
-                Task.Run(async () =>
-                {
-                    await SaveFile(file, CancellationToken.None);
-                }).Wait();
+                //Task.Run(async () =>
+                //{
+                //    await SaveFile(file, CancellationToken.None);
+                //}).Wait();
+                string SaveName = $"C:\\Users\\Talen\\Downloads\\AlienMTGWork\\{SetNameEntry.Text}";
+                //if (File.Exists(SaveName))
+                //{
+                //    DisplayAlert("File Picker Result", "FileExists", "OK");
+                //    //var task = DisplayAlert("File Picker Result", "File Exists, would you like to overwrite it?", "OK", "Cancel", FlowDirection.MatchParent);
+                //    //task.Wait();
+                //    //if  (task.Result)
+                //    //{
+                //    //    DisplayAlert("File Picker Result", "Accept", "OK");
+                //    //}
+                //    //else
+                //    //{
+                //    //    DisplayAlert("File Picker Result", "Reject", "OK");
+                //    //}
+                //}
 
 
+                File.WriteAllText(SaveName, file);
+
+                DisplayAlert("File Picker Result", "Save Complete", "OK");
+                
             }
             catch (Exception ex)
             {
@@ -144,6 +163,9 @@ namespace CardInventoryUI
             //{
             //    await Toast.Make($"The file was not saved successfully with error: {fileSaverResult.Exception.Message}").Show(cancellationToken);
             //}
+            
+
+
         }
 
 
@@ -181,15 +203,17 @@ namespace CardInventoryUI
                         };
                         string[] columns = Regex.Split(line, @",(?=(?:[^""]*""[^""]*"")*[^""]*$)");
                         int i = 0;
-                        grid.Add(new Button
+                        CardDesign cd = new CardDesign(columns[0], columns[1], columns[2], columns[3], columns[4], columns[5], columns[6], columns[7]);
+                        Button button = new Button
                         {
                             Text = "Open",
                             HorizontalOptions = LayoutOptions.Fill,
                             VerticalOptions = LayoutOptions.Center
-                        }, i, j);
+                        };
+                        button.Clicked += (object? sender, EventArgs e) => OnLoadCardClicked(sender, e, cd);
+                        grid.Add(button, i, j);
                         i++;
 
-                        CardDesign cd = new CardDesign(columns[0], columns[1], columns[2], columns[3], columns[4], columns[5], columns[6], columns[7]);
                         cardDesigns.Add(cd);
                         grid.Add(new Entry
                         {
@@ -282,12 +306,26 @@ namespace CardInventoryUI
                 }
                 CalculateStats(cardDesigns);
 
+                Random random = new Random();
+                int randomNumber = random.Next(1, lines.Length);
+                string pickedCard =  lines[randomNumber];
+                string[] pickedCardColumns = Regex.Split(pickedCard, @",(?=(?:[^""]*""[^""]*"")*[^""]*$)");
+                CardDesign cardDesign = new CardDesign(pickedCardColumns[0], pickedCardColumns[1], pickedCardColumns[2], pickedCardColumns[3], pickedCardColumns[4], pickedCardColumns[5], pickedCardColumns[6], pickedCardColumns[7]);
+                _card = Card.FromCardDesign(cardDesign);
+                CardCanvas.InvalidateSurface();
+
+
             }
             catch (Exception ex)
             {
                 Console.WriteLine("Error" + ex);
             }
 
+        }
+        private async void OnLoadCardClicked(object sender, EventArgs e, CardDesign cardDesign)
+        {
+            _card = Card.FromCardDesign(cardDesign);
+            CardCanvas.InvalidateSurface();
         }
 
         private void CalculateStats(List<CardDesign> cardDesigns)
