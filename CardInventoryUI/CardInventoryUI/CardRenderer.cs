@@ -21,37 +21,45 @@ namespace CardInventoryUI
 
             try
             {
+                int width = e.Info.Width;
+                int height = e.Info.Height;
+                //double scale = 0.155;
+                //h = 4,052
+                //w = 2,903
+                var baseHeight = 4052;
+                var baseWidth = 2903;
+                double scale = Math.Min((double)width / baseWidth, (double)height / baseHeight);
+
                 if (card == null)
                 {
                     using var paint = new SKPaint
                     {
                         Color = SKColors.Gray,
-                        TextSize = 36,
+                        TextSize = (int)(240 * scale),
                         IsAntialias = true
                     };
                     canvas.DrawText("No card loaded", 40, 100, paint);
                     return;
                 }
+                System.Diagnostics.Debug.WriteLine($"Rendering Card: {card?.Name}");
 
-                int width = e.Info.Width;
-                int height = e.Info.Height;
+                
+                
 
                 // Helper for safe image drawing
 
-                card.CalcColors();
+                card.CalcCard();
 
                 string bgPath = GetBgPath(card);
                 string boxesPath = GetBoxesPath(card);
                 string framePath = GetFramePath(card);
-                string manaPath = GetManaPath(card);
+                //string manaPath = GetManaPath(card);
                 string ptPath = GetPTPath(card);
-                double scale = 0.155;
 
                 DrawImageIfExists(e, $"C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\assets\\img\\{bgPath}", 0, -0.01, scale, scale);
                 DrawImageIfExists(e, $"C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\assets\\img\\{boxesPath}", 0, -0.26, scale, scale);
                 DrawImageIfExists(e, $"C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\assets\\img\\{framePath}", 0, 0, scale, scale);
                 //DrawImageIfExists(e, $"C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\assets\\img\\{manaPath}", 0, 0, scale, scale);
-                DrawImageIfExists(e, $"C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\assets\\img\\{ptPath}", 2, 6.3, scale, scale);
                 //DrawImageIfExists(_card.ArtFile, new SKRect(40, 80, width - 40, height / 2));
                 //DrawImageIfExists(_card.SetSymbolFile, new SKRect(width - 100, height / 2 + 40, width - 40, height / 2 + 100));
 
@@ -73,10 +81,11 @@ namespace CardInventoryUI
                 canvas.DrawText(card.Name ?? "", width / 2 - (int)(1260 * scale), height / 2 - (int)(1670 * scale), paintText);
 
                 paintText.TextSize = (int)(125 * scale);
-                canvas.DrawText(card.TypeLine ?? "", width / 2 - (int)(1260 * scale), height / 2 + (int)(500 * scale), paintText);
+                canvas.DrawText(card.Type ?? "", width / 2 - (int)(1260 * scale), height / 2 + (int)(500 * scale), paintText);
 
-                if(!string.IsNullOrEmpty(card.PT))
+                if(!string.IsNullOrEmpty(card.PT) && card.PT != "—")
                 {
+                    DrawImageIfExists(e, $"C:\\Users\\Talen\\Repos\\CardSetCreator\\CardInventoryUI\\CardInventoryUI\\assets\\img\\{ptPath}", 2, 6.3, scale, scale);
                     paintText.TextSize = (int)(150 * scale);
                     canvas.DrawText(card.PT, width / 2 + (int)(1010 * scale), height / 2 + (int)(1860 * scale), paintText);
                 }
@@ -84,18 +93,22 @@ namespace CardInventoryUI
 
                 paintText.TextSize = (int)(112 * scale);
                 paintText.Typeface = bodyFont;
-                float y = height / 2 + (int)(760 * scale);
-                if (!string.IsNullOrEmpty(card.OracleText))
-                {
-                    foreach (var line in card.OracleText.Split('\n'))
-                    {
-                        if(!string.IsNullOrEmpty(line))
-                        {
-                            canvas.DrawText(line, width / 2 - (int)(1260 * scale), y, paintText);
-                        }
-                        y += (int)(200 * scale);
-                    }
-                }
+
+                var textArea = new SKRect(width / 2 - (int)(1280 * scale), height / 2 + (int)(620 * scale), width / 2 + (int)(1280 * scale), height / 2 + (int)(1820 * scale));
+                DrawWrappedText(canvas, card.OracleText ?? card.Notes, paintText, textArea);
+
+                //float y = height / 2 + (int)(760 * scale);
+                //if (!string.IsNullOrEmpty(card.OracleText))
+                //{
+                //    foreach (var line in card.OracleText.Split('\n'))
+                //    {
+                //        if(!string.IsNullOrEmpty(line))
+                //        {
+                //            canvas.DrawText(line, width / 2 - (int)(1260 * scale), y, paintText);
+                //        }
+                //        y += (int)(200 * scale);
+                //    }
+                //}
 
                 string cardName = card.Name;
                 string manaCost = card.ManaCost;
@@ -107,9 +120,10 @@ namespace CardInventoryUI
                 float rightBoundaryAfterIcons = DrawManaRightToLeft(
                     canvas,
                     manaCost,
-                    _manaFolder,    // folder where mana PNGs/SVGs live
+                    _manaFolder,
                     xPosition,
-                    yBaseline
+                    yBaseline,
+                    scale
                 );
 
                 float availableWidthForName = rightBoundaryAfterIcons - xPosition;
@@ -132,17 +146,17 @@ namespace CardInventoryUI
                 using var errorPaint = new SKPaint
                 {
                     Color = SKColors.Red,
-                    TextSize = 24,
+                    TextSize = 12,
                     IsAntialias = true
                 };
-                canvas.DrawText("Error: " + ex.Message, 20, 50, errorPaint);
-                float y = 100;
+                canvas.DrawText("Error: " + ex.Message, 10, 20, errorPaint);
+                float y = 40;
                 if (!string.IsNullOrEmpty(ex.StackTrace))
                 {
                     foreach (var line in ex.StackTrace.Split('\n'))
                     {
-                        canvas.DrawText(line, 20, y, errorPaint);
-                        y += (int)(20);
+                        canvas.DrawText(line, 10, y, errorPaint);
+                        y += (int)(10);
                     }
                 }
                 System.Diagnostics.Debug.WriteLine("PaintSurface Exception: " + ex);
@@ -178,7 +192,7 @@ namespace CardInventoryUI
 
         string GetFramePath(Card card)
         {
-            if (card.TypeLine.Contains("Artifact"))
+            if (card.Type.Contains("Artifact"))
                 return "frames/Artifact.png";
             //if (card.TypeLine.Contains("Land"))
             //    return "frames/land.png";
@@ -200,43 +214,19 @@ namespace CardInventoryUI
                 _ => "frames/Colourless.png"
             };
         }
-        string GetManaPath(Card card)
-        {
-            //if (card.TypeLine.Contains("Artifact"))
-            //    return "color_indicators/Artifact.png";
-            //if (card.TypeLine.Contains("Land"))
-            //    return "frames/land.png";
-            //if (card.TypeLine.Contains("Planeswalker"))
-            //    return "frames/planeswalker.png";
-
-            //if (card.Colors == null || card.Colors.Length == 0)
-            //    return "color_indicators/Colourless.png";
-            //if (card.Colors.Length > 1)
-            //    return "color_indicators/Gold.png";
-
-            return card.Colors[0] switch
-            {
-                "W" => "symbols/W.svg",
-                "U" => "symbols/U.svg",
-                "B" => "symbols/B.svg",
-                "R" => "symbols/R.svg",
-                "G" => "symbols/G.svg",
-                _ => "symbols/W.svg"
-            };
-        }
         string GetPTPath(Card card)
         {
-            if (card.TypeLine.Contains("Artifact"))
-                return "color_indicators/Artifact.png";
+            if (card.Type.Contains("Artifact"))
+                return "pt_boxes/Artifact.png";
             //if (card.TypeLine.Contains("Land"))
             //    return "frames/land.png";
             //if (card.TypeLine.Contains("Planeswalker"))
             //    return "frames/planeswalker.png";
 
             if (card.Colors == null || card.Colors.Length == 0)
-                return "color_indicators/Colourless.png";
+                return "pt_boxes/Colourless.png";
             if (card.Colors.Length > 1)
-                return "color_indicators/Gold.png";
+                return "pt_boxes/Gold.png";
 
             return card.Colors[0] switch
             {
@@ -250,7 +240,7 @@ namespace CardInventoryUI
         }
         string GetBoxesPath(Card card)
         {
-            if (card.TypeLine.Contains("Artifact"))
+            if (card.Type.Contains("Artifact"))
                 return "boxes/Artifact.png";
             //if (card.TypeLine.Contains("Land"))
             //    return "frames/land.png";
@@ -274,7 +264,7 @@ namespace CardInventoryUI
         }
         string GetBgPath(Card card)
         {
-            if (card.TypeLine.Contains("Artifact"))
+            if (card.Type.Contains("Artifact"))
                 return "bg/Artifact.png";
             //if (card.TypeLine.Contains("Land"))
             //    return "frames/land.png";
@@ -297,10 +287,9 @@ namespace CardInventoryUI
             };
         }
 
-
         // sizes (adjust to match your layout)
-        public float ManaIconSize { get; set; } = 28f;
-        public float ManaIconPadding { get; set; } = 4f;
+        public float ManaIconSize { get; set; } = 170f;
+        public float ManaIconPadding { get; set; } = 26f;
 
         // caches
         private readonly Dictionary<string, SKBitmap> _pngCache = new(StringComparer.OrdinalIgnoreCase);
@@ -488,7 +477,7 @@ namespace CardInventoryUI
         /// <param name="yBaseline">baseline Y where icons should align</param>
         /// <param name="width">total width available for name+icons region</param>
         /// <returns>X coordinate (float) that can be used as the right boundary for the name text (i.e. availableWidth = returnedX - xLeft)</returns>
-        public float DrawManaRightToLeft(SKCanvas canvas, string manaCost, string baseFolder, float xRight, float yBaseline)
+        public float DrawManaRightToLeft(SKCanvas canvas, string manaCost, string baseFolder, float xRight, float yBaseline, double scale)
         {
             float rightX = xRight;
             if (canvas == null) return rightX;
@@ -497,8 +486,8 @@ namespace CardInventoryUI
             var tokens = ParseManaCost(manaCost);
             if (tokens == null || tokens.Count == 0) return rightX;
 
-            float iconSize = ManaIconSize;
-            float pad = ManaIconPadding;
+            float iconSize = (float) (ManaIconSize * scale);
+            float pad = (float)(ManaIconPadding * scale);
 
             // draw reversed
             foreach (var token in tokens.AsEnumerable().Reverse())
@@ -535,7 +524,82 @@ namespace CardInventoryUI
 
             return rightX; // leftmost X after icons drawn
         }
+        public void DrawWrappedText(SKCanvas canvas, string text, SKPaint paint, SKRect area, float lineSpacing = 1.2f, float minFontSize = 12f)
+        {
+            if (string.IsNullOrWhiteSpace(text))
+                return;
 
+            float originalSize = paint.TextSize;
+
+            // Keep shrinking until the text fits or hits minFontSize
+            while (paint.TextSize >= minFontSize)
+            {
+                if (TryDrawWrappedText(canvas, text, paint, area, lineSpacing, simulate: false))
+                    return;
+
+                paint.TextSize -= 1f;
+            }
+
+            // If still too big, just draw truncated text
+            paint.TextSize = minFontSize;
+            TryDrawWrappedText(canvas, text, paint, area, lineSpacing, simulate: false, truncate: true);
+
+            // Restore paint size (in case reused later)
+            paint.TextSize = originalSize;
+        }
+
+        private bool TryDrawWrappedText(SKCanvas canvas, string text, SKPaint paint, SKRect area, float lineSpacing, bool simulate, bool truncate = false)
+        {
+            float lineHeight = paint.TextSize * lineSpacing;
+            float x = area.Left;
+            float y = area.Top + paint.TextSize;
+
+            var paragraphs = text.Split('\n');
+
+            foreach (var para in paragraphs)
+            {
+                var words = para.Split(' ');
+                var line = "";
+
+                foreach (var word in words)
+                {
+                    var testLine = string.IsNullOrEmpty(line) ? word : line + " " + word;
+                    float testWidth = paint.MeasureText(testLine);
+
+                    if (testWidth > area.Width)
+                    {
+                        if (!simulate)
+                            canvas.DrawText(line, x, y, paint);
+
+                        line = word;
+                        y += lineHeight;
+
+                        if (y > area.Bottom)
+                            return truncate; // if truncating, accept overflow
+                        if (simulate) return false;
+                    }
+                    else
+                    {
+                        line = testLine;
+                    }
+                }
+
+                if (!string.IsNullOrEmpty(line))
+                {
+                    if (!simulate)
+                        canvas.DrawText(line, x, y, paint);
+
+                    y += lineHeight;
+                    if (y > area.Bottom)
+                        return truncate;
+                }
+
+                // small gap between abilities
+                y += lineHeight * 0.2f;
+            }
+
+            return true;
+        }
         public void Dispose()
         {
             // dispose bitmaps

@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CardInventoryUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+79485a818706ddbcc6e3a6f0db4fe799fe7f57e7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+a65ecac4aa3329c7575ec5739177599ff5ae700d")]
 [assembly: System.Reflection.AssemblyProductAttribute("CardInventoryUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CardInventoryUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

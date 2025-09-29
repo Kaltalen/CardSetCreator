@@ -2,98 +2,137 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:skia="clr-namespace:SkiaSharp.Views.Maui.Controls;assembly=SkiaSharp.Views.Maui.Controls"
-             x:Class="CardInventoryUI.SetCreator">
-
-    <ScrollView>
-        <VerticalStackLayout
-            Padding="30,0"
-            Spacing="20">
-            <Border Stroke="Black"
+             x:Class="CardInventoryUI.SetCreator"
+             x:Name="CardsPage">
+    <FlexLayout Direction="Row"
+            AlignItems="Center"
+            JustifyContent="SpaceEvenly"
+            Wrap="Wrap"
+            x:Name="Page">
+        <Border Stroke="Black"
                 Padding="5">
+            <VerticalStackLayout
+                Padding="30,0"
+                Spacing="20">
                 <HorizontalStackLayout 
-                    Padding="30,0"
-                    Spacing="25">
-                    <Image
-                        Source="https://cdn-cardmavin.mavin.io/wp-content/uploads/2019/12/Unsanctioned-MTG-set-symbol-150x146.png"
-                        HeightRequest="40"
-                        Aspect="AspectFit"/>
+                Padding="30,0"
+                Spacing="25">
+                    <FlexLayout Direction="Row"
+FlexLayout.Grow="1">
+                        <Button
+    x:Name="PickCSVBtn"
+    Text="Load CSV" 
+    Clicked="PickCSV"
+    HorizontalOptions="Fill"
+    VerticalOptions="Center"/>
+                        <Entry
+    x:Name="SetNameEntry"
+    Text="AVPSetvX.csv" 
+    HorizontalOptions="Fill"
+    VerticalOptions="Center"/>
+                        <Button
+    x:Name="SaveCSVBtn"
+    Text="Save CSV" 
+    Clicked="SaveCSV"
+    HorizontalOptions="Fill"
+    VerticalOptions="Center"/>
+                        <Border Stroke="Black"
+    Padding="5">
+                            <Label
+        Text="Colours"
+        x:Name="StatsLabel1"
+        Style="{StaticResource SubHeadline}"/>
+                        </Border>
+                        <Border Stroke="Black"
+    Padding="5">
+                            <Label
+        Text="Designing Sets"
+        x:Name="StatsLabel2"
+        Style="{StaticResource SubHeadline}"/>
+                        </Border>
+                        <Border Stroke="Black"
+    Padding="5">
+                            <Label
+        Text="Designing Sets"
+        x:Name="StatsLabel3"
+        Style="{StaticResource SubHeadline}"/>
+                        </Border>
+                        <skia:SKCanvasView x:Name="CardCanvas" 
+           PaintSurface="OnPaintSurface"
+           HeightRequest="314" 
+           WidthRequest="225"/>
 
-                    <Label
-                        Text="MTG Set Designer!"
-                        Style="{StaticResource Headline}"
-                        SemanticProperties.HeadingLevel="Level1" />
-                    <Label
-                        Text="Designing Sets"
-                        Style="{StaticResource SubHeadline}"
-                        SemanticProperties.HeadingLevel="Level2"/>
+
+                    </FlexLayout>
                 </HorizontalStackLayout>
-            </Border>
 
-
-            <FlexLayout Direction="Row"
-                FlexLayout.Grow="1">
-                <Button
-                    x:Name="PickCSVBtn"
-                    Text="Load CSV" 
-                    Clicked="PickCSV"
-                    HorizontalOptions="Fill"
-                    VerticalOptions="Center"/>
-                <Entry
-                    x:Name="SetNameEntry"
-                    Text="AVPSetvX.csv" 
-                    HorizontalOptions="Fill"
-                    VerticalOptions="Center"/>
-                <Button
-                    x:Name="SaveCSVBtn"
-                    Text="Save CSV" 
-                    Clicked="SaveCSV"
-                    HorizontalOptions="Fill"
-                    VerticalOptions="Center"/>
-                <Border Stroke="Black"
-                    Padding="5">
-                    <Label
-                        Text="Colours"
-                        x:Name="StatsLabel1"
-                        Style="{StaticResource SubHeadline}"/>
-                </Border>
-                <Border Stroke="Black"
-                    Padding="5">
-                    <Label
-                        Text="Designing Sets"
-                        x:Name="StatsLabel2"
-                        Style="{StaticResource SubHeadline}"/>
-                </Border>
-                <Border Stroke="Black"
-                    Padding="5">
-                    <Label
-                        Text="Designing Sets"
-                        x:Name="StatsLabel3"
-                        Style="{StaticResource SubHeadline}"/>
-                </Border>
-                <skia:SKCanvasView x:Name="CardCanvas" 
-                           PaintSurface="OnPaintSurface"
-                           HeightRequest="628" 
-                           WidthRequest="450"/>
-
-
-            </FlexLayout>
-
-
-            
-
-            <Border Stroke="Black"
-                Padding="5">
-                <FlexLayout Direction="Row"
-                    AlignItems="Center"
-                    JustifyContent="SpaceEvenly"
-                    Wrap="Wrap"
-                    x:Name="CardList">
-                    
-                </FlexLayout>
+            </VerticalStackLayout>
                 
-            </Border>
-        </VerticalStackLayout>
-        
-    </ScrollView>
+            
+            
+            
+            
+            
+        </Border>
+        <ScrollView>
+            <VerticalStackLayout
+                Padding="30,0"
+                Spacing="20">
+                
+                
+
+                <CollectionView ItemsSource="{Binding Cards}"
+                                SelectedItem="{Binding SelectedCard, Mode=TwoWay}"
+                                SelectionMode="Single">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid Padding="5" ColumnDefinitions="Auto,Auto,*,Auto,Auto,Auto,Auto,Auto,*,Auto">
+                                <Button 
+                                    Text="Draw"
+                                    WidthRequest="60"
+                                    Command="{Binding BindingContext.DrawCardCommand, Source={x:Reference CardsPage}}"
+                                    CommandParameter="{Binding .}" />
+
+                                <!-- Number -->
+                                <Entry Grid.Column="1" Text="{Binding Number, Mode=TwoWay}" WidthRequest="60"/>
+
+                                <!-- Name -->
+                                <Entry Grid.Column="2" Text="{Binding Name, Mode=TwoWay}" />
+                                <!-- Slot -->
+                                <Entry Grid.Column="3" Text="{Binding Slot, Mode=TwoWay}" WidthRequest="80"/>
+                                <!-- Rarity -->
+                                <Entry Grid.Column="4" Text="{Binding Rarity, Mode=TwoWay}" WidthRequest="80"/>
+                                <!-- Mana Cost -->
+                                <Entry Grid.Column="5" Text="{Binding ManaCost, Mode=TwoWay}" WidthRequest="80"/>
+                                <!-- Type -->
+                                <Entry Grid.Column="6" Text="{Binding Type, Mode=TwoWay}" WidthRequest="80"/>
+                                <!-- PT -->
+                                <Entry Grid.Column="7" Text="{Binding PT, Mode=TwoWay}" WidthRequest="80"/>
+                                <!-- Notes -->
+                                <Entry Grid.Column="8" Text="{Binding Notes, Mode=TwoWay}" />
+                                <!-- OracleText -->
+                                <Entry Grid.Column="9" Text="{Binding OracleText, Mode=TwoWay}" WidthRequest="80"/>
+                            </Grid>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+
+                <Border Stroke="Black"
+            Padding="5">
+                    <FlexLayout Direction="Row"
+                AlignItems="Center"
+                JustifyContent="SpaceEvenly"
+                Wrap="Wrap"
+                x:Name="CardList">
+
+                    </FlexLayout>
+
+                </Border>
+            </VerticalStackLayout>
+
+        </ScrollView>
+    </FlexLayout>
+    
 
 </ContentPage>

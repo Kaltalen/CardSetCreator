@@ -72,7 +72,7 @@ namespace CardInventoryUI
                     HorizontalAlignment.Left, VerticalAlignment.Top);
 
                 canvas.FontSize = 16;
-                canvas.DrawString(Card.TypeLine, 20, 370, 300, 30,
+                canvas.DrawString(Card.Type, 20, 370, 300, 30,
                     HorizontalAlignment.Left, VerticalAlignment.Top);
 
                 canvas.FontSize = 14;

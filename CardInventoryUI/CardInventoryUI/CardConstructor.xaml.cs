@@ -51,7 +51,7 @@ namespace CardInventoryUI
         {
             "Name": "Test Knight",
             "ManaCost": "{2}{U}",
-            "TypeLine": "Creature — Human Knight",
+            "Type": "Creature — Human Knight",
             "PT": "2/2",
             "OracleText": "First strike\nWhenever Test Knight attacks, draw a card.",
             "ArtFile": "Resources/Images/test_art.png",
@@ -149,7 +149,7 @@ namespace CardInventoryUI
         }
         string GetFramePath(Card card)
         {
-            if (card.TypeLine.Contains("Artifact"))
+            if (card.Type.Contains("Artifact"))
                 return "frames/Artifact.png";
             //if (card.TypeLine.Contains("Land"))
             //    return "frames/land.png";
@@ -197,7 +197,7 @@ namespace CardInventoryUI
         }
         string GetPTPath(Card card)
         {
-            if (card.TypeLine.Contains("Artifact"))
+            if (card.Type.Contains("Artifact"))
                 return "color_indicators/Artifact.png";
             //if (card.TypeLine.Contains("Land"))
             //    return "frames/land.png";
@@ -221,7 +221,7 @@ namespace CardInventoryUI
         }
         string GetBoxesPath(Card card)
         {
-            if (card.TypeLine.Contains("Artifact"))
+            if (card.Type.Contains("Artifact"))
                 return "boxes/Artifact.png";
             //if (card.TypeLine.Contains("Land"))
             //    return "frames/land.png";
@@ -245,7 +245,7 @@ namespace CardInventoryUI
         }
         string GetBgPath(Card card)
         {
-            if (card.TypeLine.Contains("Artifact"))
+            if (card.Type.Contains("Artifact"))
                 return "bg/Artifact.png";
             //if (card.TypeLine.Contains("Land"))
             //    return "frames/land.png";
